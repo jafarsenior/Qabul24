@@ -1,0 +1,116 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+
+:root {
+  --primary: #0E7C5A;
+  --primary-light: #12A478;
+  --primary-dark: #095C41;
+  --accent: #00E5A0;
+  --surface: #0A0F1A;
+  --surface-2: #0F1827;
+  --surface-3: #162135;
+  --surface-4: #1E2D45;
+  --border: rgba(255,255,255,0.08);
+  --border-glow: rgba(0,229,160,0.15);
+  --text-1: #F0F6FF;
+  --text-2: #8FA8C8;
+  --text-3: #5A7A9A;
+  --glow: 0 0 40px rgba(0,229,160,0.08);
+}
+
+body {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  background: var(--surface);
+  color: var(--text-1);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; }
+
+/* ── Global overrides ── */
+.bg-\[\#F4F6F9\] { background-color: var(--surface) !important; }
+.bg-white { background-color: var(--surface-2) !important; color: var(--text-1); }
+.bg-gray-50 { background-color: var(--surface-3) !important; }
+.bg-gray-100 { background-color: var(--surface-4) !important; }
+.hover\:bg-gray-50:hover { background-color: var(--surface-3) !important; }
+.hover\:bg-gray-100:hover { background-color: var(--surface-4) !important; }
+.border-gray-100, .border-gray-200, .border-gray-300 { border-color: var(--border) !important; }
+.ring-gray-200 { --tw-ring-color: var(--border) !important; }
+.text-gray-400, .text-gray-500 { color: var(--text-3) !important; }
+.text-gray-600 { color: var(--text-2) !important; }
+.text-gray-700 { color: #A0BDD8 !important; }
+.text-gray-900 { color: var(--text-1) !important; }
+
+input, textarea, select {
+  background-color: var(--surface-3) !important;
+  border-color: var(--border) !important;
+  color: var(--text-1) !important;
+}
+input::placeholder, textarea::placeholder { color: var(--text-3) !important; }
+option { background-color: var(--surface-2); color: var(--text-1); }
+table thead { background-color: var(--surface-3) !important; }
+table thead th { color: var(--text-2) !important; font-size: 11px; letter-spacing: 0.08em; }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--surface-4); border-radius: 3px; }
+
+/* ── Ticket (print) ── */
+#ticket {
+  background: #fff !important;
+  color: #111827 !important;
+}
+#ticket .text-gray-500 { color: #6b7280 !important; }
+#ticket .text-gray-600 { color: #4b5563 !important; }
+#ticket .border-gray-300 { border-color: #d1d5db !important; }
+
+@media print {
+  body * { visibility: hidden; }
+  #ticket, #ticket * { visibility: visible; }
+  #ticket {
+    position: absolute; left: 0; top: 0;
+    width: 80mm; font-size: 12pt; box-shadow: none !important;
+  }
+  .no-print { display: none !important; }
+}
+
+/* ── Animations ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-glow {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.animate-fadeUp { animation: fadeUp 0.5s ease forwards; }
+.animate-float { animation: float 4s ease-in-out infinite; }
+
+/* ── Mesh background ── */
+.mesh-bg {
+  background: 
+    radial-gradient(ellipse 80% 80% at 20% -20%, rgba(14,124,90,0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 60% at 80% 110%, rgba(0,229,160,0.08) 0%, transparent 50%),
+    var(--surface);
+}
+
+.mesh-bg-2 {
+  background:
+    radial-gradient(ellipse 60% 40% at 10% 50%, rgba(14,124,90,0.1) 0%, transparent 60%),
+    var(--surface-2);
+}
