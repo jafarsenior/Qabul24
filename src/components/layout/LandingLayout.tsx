@@ -5,7 +5,7 @@ export default function LandingLayout() {
     <nav className="sticky top-0 z-40 border-b border-[rgba(255,255,255,0.06)] bg-[rgba(10,15,26,0.85)] backdrop-blur-xl">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link to="/" className="flex items-center">
-          <img className="w-[180px] h-[auto]" src="/public/logo.png"/>
+          <img className="w-[180px] h-[auto]" src="/logo.png"/>
         </Link>
         <div className="hidden gap-8 text-sm font-medium text-[#8FA8C8] md:flex">
           <a href="/#home" className="hover:text-[#F0F6FF] transition-colors">Bosh sahifa</a>

@@ -41,7 +41,7 @@ export default function RegisterPage() {
         </Link>
 
         <div className="mb-8 text-center">
-          <img src="/public/logo.png"/>
+          <img src="/logo.png"/>
           <h1 className="text-2xl font-bold text-[#F0F6FF]" style={{fontFamily:'Sora,sans-serif'}}>Ro'yxatdan o'tish</h1>
           <p className="mt-1.5 text-sm text-[#8FA8C8]">Bemor akkauntini yarating</p>
         </div>

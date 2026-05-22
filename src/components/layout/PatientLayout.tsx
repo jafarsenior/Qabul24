@@ -22,7 +22,7 @@ export default function PatientLayout() {
           <div className="flex items-center gap-4">
             <button className="text-[#8FA8C8] hover:text-[#F0F6FF] md:hidden" onClick={() => setOpen(true)}><Menu size={20} /></button>
             <div className="flex items-center gap-2.5">
-              <img className="w-50" src="/public/logo.png"/>
+              <img className="w-50" src="/logo.png"/>
             </div>
           </div>
 

@@ -39,7 +39,7 @@ export default function AdminLayout() {
         {/* Logo */}
         <div className="flex items-center justify-between border-b border-[rgba(255,255,255,0.06)] px-6 py-5">
           <div className="flex items-center gap-2.5">
-              <img className="w-50" src="/public/logo.png"/>
+              <img className="w-50" src="/logo.png"/>
           </div>
           <button className="text-[#8FA8C8] hover:text-[#F0F6FF] md:hidden" onClick={() => setOpen(false)}><X size={18} /></button>
         </div>

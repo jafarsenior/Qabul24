@@ -39,7 +39,7 @@ export default function LoginPage() {
 
         {/* Logo */}
         <div className="mb-8 text-center">
-          <img src="/public/logo.png"/>
+          <img src="/logo.png"/>
           <p className="mt-1.5 text-sm text-[#8FA8C8]">Tizimga kirish</p>
         </div>
 
